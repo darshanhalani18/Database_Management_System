@@ -1,4 +1,4 @@
-# Database_Management_System  
+# Database_Management_System
 
 A short description of what this project does.
 
